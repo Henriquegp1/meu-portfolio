@@ -541,6 +541,8 @@ document.addEventListener('DOMContentLoaded', () => {
         setInterval(draw, 60);
         window.addEventListener('resize', () => { canvas.height = window.innerHeight; });
     }
+
+    
     setupCascade('cascade-left', '#d279ee');
     setupCascade('cascade-right', '#8e44ad');
     
