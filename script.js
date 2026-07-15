@@ -11,18 +11,24 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav_contact': 'Contato',
             'hero_greeting': 'Hello, World!',
             'hero_intro': 'Prazer, eu sou',
-            'hero_bio': 'Desenvolvedor Python focado em backend e automação, buscando resolver problemas complexos com código limpo e eficiente. Entusiasta de web scraping e APIs.',
+            'hero_bio': 'Desenvolvedor de Software focado em Backend com Python. Construindo APIs robustas, integrando serviços complexos e desenvolvendo soluções full-stack com código limpo e estruturado.',
             'about_title': 'Sobre Mim',
-            'about_desc': 'Sou um estudante de Análise e Desenvolvimento de Sistemas com uma paixão por transformar ideias em realidade através do código. Minha jornada na programação começou com a curiosidade e rapidamente evoluiu para um foco em desenvolvimento <span class="highlight">backend com Python</span>.<br><br>Acredito que a melhor forma de aprender é construindo, e por isso dedico meu tempo a projetos práticos, como o desenvolvimento de <span class="highlight">web scrapers</span> e a criação de <span class="highlight">APIs com Flask</span>.<br><br>Atualmente, busco uma oportunidade de estágio onde eu possa aplicar meu conhecimento técnico em um ambiente de equipe, contribuir ativamente para a resolução de problemas e continuar crescendo como desenvolvedor.',
+            'about_desc': 'Graduado em Análise e Desenvolvimento de Sistemas e atualmente cursando Ciência da Computação, sou um desenvolvedor apaixonado por transformar ideias em <span class="highlight">sistemas robustos</span>. Minha jornada na programação evoluiu de pequenos scripts de automação para a criação de aplicações full-stack complexas.<br><br>Acredito que a melhor forma de aprender é construindo, por isso foco em projetos práticos que resolvem problemas reais de arquitetura e integração, como o desenvolvimento de <span class="highlight">APIs de alta performance com FastAPI</span> e o gerenciamento de serviços em nuvem.<br><br>Atualmente, busco desafios como desenvolvedor backend, onde possa aplicar meu conhecimento técnico em ambientes de equipe, contribuir para a resolução de problemas escaláveis e continuar evoluindo como engenheiro de software.',
+            
+            // TÍTULOS DOS PROJETOS (Corrigidos para 1 a 5)
             'projects_title': 'Meus Projetos',
-            'project1_title': 'Web Scraper de Vagas',
-            'project1_desc': 'Script em Python que coleta vagas de tecnologia diretamente da API da Gupy.',
-            'project2_title': 'Site de Portfólio Pessoal',
-            'project2_desc': 'Meu portfólio profissional construído com HTML/CSS e deploy automatizado na Vercel.',
-            'project3_title': 'Pc Control Hub',
-            'project3_desc': 'Aplicativo de gerenciamento do computador feito exclusivamente por Python.',
-            'project4_title': 'AI Privacy Firewall',
-            'project4_desc': 'Firewall em Python que utiliza NLP para sanitizar dados sensíveis e garantir a conformidade com a LGPD em interações com IAs.',
+            'project1_title': 'Overwatch Stadium',
+            'project2_title': 'Web Scraper de Vagas',
+            'project3_title': 'Site de Portfólio Pessoal',
+            'project4_title': 'Pc Control Hub',
+            'project5_title': 'AI Privacy Firewall',
+
+            'project1_desc': 'Plataforma full-stack de gerenciamento de torneios de Overwatch 2, desenvolvida para um streamer.',
+            'project2_desc': 'Script em Python que coleta vagas de tecnologia diretamente da API da Gupy.',
+            'project3_desc': 'Meu portfólio profissional construído com HTML/CSS e deploy automatizado na Vercel.',
+            'project4_desc': 'Aplicativo de gerenciamento do computador feito exclusivamente por Python.',
+            'project5_desc': 'Firewall em Python que utiliza NLP para sanitizar dados sensíveis e garantir a conformidade com a LGPD em interações com IAs.',
+            
             'project_button': 'Ver no GitHub',
             'skills_title': 'Minhas Habilidades',
             'contact_title': 'Contato',
@@ -35,8 +41,21 @@ document.addEventListener('DOMContentLoaded', () => {
             'desc_git': 'Git: Controle de versão distribuído, essencial para colaboração em projetos.',
             'desc_github': 'GitHub: Plataforma para hospedagem de código, colaboração e portfólio.',
             'desc_vscode': 'VS Code: Editor de código moderno, extensível e produtivo.',
-            'desc_java': 'Java: Linguagem robusta, multiplataforma, muito usada em sistemas corporativos.'
+            'desc_java': 'Java: Linguagem robusta, multiplataforma, muito usada em sistemas corporativos.',
+            'desc_fastapi': 'FastAPI: Framework web moderno e de alta performance para construção de APIs em Python.',
+            'desc_postgresql': 'PostgreSQL: Banco de dados relacional robusto, open-source e muito poderoso para aplicações complexas.',
+            'desc_typescript': 'TypeScript: Superset do JavaScript que adiciona tipagem estática, trazendo mais segurança e escalabilidade ao código.',
+            'desc_react': 'React: Biblioteca JavaScript para criação de interfaces de usuário dinâmicas e baseadas em componentes.',
+            'desc_nextjs': 'Next.js: Framework React para produção, permitindo renderização do lado do servidor (SSR) e geração de sites estáticos (SSG).',
+            'desc_tailwindcss': 'Tailwind CSS: Framework CSS utility-first para criação rápida e flexível de interfaces customizadas.',
             
+            // DESCRIÇÕES LONGAS DO PAINEL DE PROJETOS
+            'btn_saber_mais': 'Saber Mais',
+            'details_1': 'Plataforma em produção com arquitetura robusta. Desenvolvi a API REST com FastAPI e PostgreSQL, gerenciando integrações assíncronas via Google Apps Script e geração automática de chaves (fase suíça e mata-mata). O frontend foi feito com Next.js, TypeScript e Tailwind CSS, incluindo autenticação JWT, proteção de rotas e webhooks seguros.',
+            'details_2': 'O script automatiza a busca por oportunidades de emprego manipulando requisições HTTP e extraindo dados em formato JSON para facilitar a filtragem das melhores vagas de tecnologia.',
+            'details_3': 'Construído do zero sem o uso de templates, focando em design responsivo, animações em JavaScript puro (como o efeito Matrix) e controle de versão eficiente integrado à Vercel.',
+            'details_4': 'Ferramenta desktop robusta utilizando a interface gráfica do PySide6 conectada diretamente à API do Windows para executar tarefas de sistema e automações de baixo nível.',
+            'details_5': 'Solução focada em segurança da informação. Utilizei Processamento de Linguagem Natural (NLP) via FastAPI para criar um proxy que anonimiza dados confidenciais antes que cheguem a modelos de inteligência artificial públicos.',
         },
         'en': {
             'nav_about': 'About Me',
@@ -45,18 +64,23 @@ document.addEventListener('DOMContentLoaded', () => {
             'nav_contact': 'Contact',
             'hero_greeting': 'Hello, World!',
             'hero_intro': 'Hi, I am',
-            'hero_bio': 'Python developer focused on backend and automation, seeking to solve complex problems with clean and efficient code. Web scraping and APIs enthusiast.',
-            'about_title': 'About Me',
-            'about_desc': 'I am a Systems Analysis and Development student with a passion for turning ideas into reality through code. My programming journey began with curiosity and quickly evolved to a focus on <span class="highlight">backend development with Python</span>.<br><br>I believe the best way to learn is by building, which is why I dedicate my time to practical projects, such as developing <span class="highlight">web scrapers</span> and creating <span class="highlight">APIs with Flask</span>.<br><br>Currently, I am looking for an internship opportunity where I can apply my technical knowledge in a team environment, actively contribute to problem-solving, and continue to grow as a developer.',
+            'hero_bio': 'Software Developer focused on Backend with Python. Building robust APIs, integrating complex services, and developing full-stack solutions with clean and structured code.',
+            'about_desc': 'Graduated in Systems Analysis and Development and currently studying Computer Science, I am a developer passionate about turning ideas into <span class="highlight">robust systems</span>. My programming journey has evolved from small automation scripts to creating complex full-stack applications.<br><br>I believe the best way to learn is by building, which is why I focus on practical projects that solve real architecture and integration problems, such as developing <span class="highlight">high-performance APIs with FastAPI</span> and managing cloud services.<br><br>Currently, I am seeking challenges as a backend developer, where I can apply my technical knowledge in team environments, contribute to solving scalable problems, and continue evolving as a software engineer.',
+            
+            // TÍTULOS DOS PROJETOS (Corrigidos para 1 a 5)
             'projects_title': 'My Projects',
-            'project1_title': 'Job Vacancy Scraper',
-            'project1_desc': 'Python script that collects tech job vacancies directly from the Gupy API. ㅤㅤㅤ',// Letra invisivel para alinhar
-            'project2_title': 'Personal Portfolio Website',
-            'project2_desc': 'My professional portfolio built with HTML/CSS and automated deployment on Vercel.',
-            'project3_title': 'Pc Control Hub',
-            'project3_desc': 'Computer management application written exclusively in Python.',
-            'project4_title': 'AI Privacy Firewall',
-            'project4_desc': 'Python-based firewall using NLP to sanitize sensitive data and ensure data privacy compliance for AI interactions.',
+            'project1_title': 'Overwatch Stadium',
+            'project2_title': 'Job Vacancy Scraper',
+            'project3_title': 'Personal Portfolio Website',
+            'project4_title': 'Pc Control Hub',
+            'project5_title': 'AI Privacy Firewall',
+
+            'project1_desc': 'Full-stack Overwatch 2 tournament management platform, developed for a streamer.',
+            'project2_desc': 'Python script that collects tech job vacancies directly from the Gupy API.',
+            'project3_desc': 'My professional portfolio built with HTML/CSS and automated deployment on Vercel.',
+            'project4_desc': 'Computer management application built exclusively with Python.',
+            'project5_desc': 'Python-based firewall using NLP to sanitize sensitive data and ensure data privacy compliance in AI interactions.',
+            
             'project_button': 'View on GitHub',
             'skills_title': 'My Skills',
             'contact_title': 'Contact',
@@ -69,9 +93,21 @@ document.addEventListener('DOMContentLoaded', () => {
             'desc_git': 'Git: A distributed version control system, essential for project collaboration.',
             'desc_github': 'GitHub: A platform for code hosting, collaboration, and portfolio management.',
             'desc_vscode': 'VS Code: A modern, extensible, and productive code editor.',
-            'desc_java': 'Java: A robust, multi-platform language widely used in corporate systems.'
+            'desc_java': 'Java: A robust, multi-platform language widely used in corporate systems.',
+            'desc_fastapi': 'FastAPI: A modern, high-performance web framework for building APIs with Python.',
+            'desc_postgresql': 'PostgreSQL: A powerful, open-source object-relational database system for complex applications.',
+            'desc_typescript': 'TypeScript: A JavaScript superset that adds static typing, bringing more safety and scalability to the code.',
+            'desc_react': 'React: A JavaScript library for building dynamic, component-based user interfaces.',
+            'desc_nextjs': 'Next.js: A React framework for production, enabling server-side rendering (SSR) and static site generation (SSG).',
+            'desc_tailwindcss': 'Tailwind CSS: A utility-first CSS framework for rapidly building custom user interfaces.',
             
-            
+            // DESCRIÇÕES LONGAS DO PAINEL DE PROJETOS
+            'btn_saber_mais': 'Learn More',
+            'details_1': 'Production platform with a robust architecture. I developed the REST API with FastAPI and PostgreSQL, managing asynchronous integrations via Google Apps Script and automatic bracket generation (Swiss stage and knockouts). The frontend was built with Next.js, TypeScript, and Tailwind CSS, including JWT authentication, route protection, and secure webhooks.',
+            'details_2': 'The script automates the search for job opportunities by manipulating HTTP requests and extracting data in JSON format to facilitate the filtering of the best tech vacancies.',
+            'details_3': 'Built from scratch without using templates, focusing on responsive design, pure JavaScript animations (like the Matrix effect), and efficient version control integrated with Vercel.',
+            'details_4': 'Robust desktop tool using the PySide6 graphical interface connected directly to the Windows API to execute system tasks and low-level automations.',
+            'details_5': 'Information security-focused solution. I used Natural Language Processing (NLP) via FastAPI to create a proxy that anonymizes sensitive data before it reaches public artificial intelligence models.',
         }
     };
 
@@ -82,11 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const langElements = document.querySelectorAll('[data-lang]');
     const allTranslatableElements = document.querySelectorAll('[data-key]');
 
-    // Função principal que troca os textos
     function translatePage(language) {
-        // Muda o atributo 'lang' da página inteira
         document.documentElement.lang = language;
-        // Itera sobre todos os elementos com a etiqueta 'data-key'
         allTranslatableElements.forEach(element => {
             const key = element.getAttribute('data-key');
             if (translations[language] && translations[language][key]) {
@@ -94,7 +127,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Atualiza qual botão (PT ou EN) está com o estilo "ativo"
         langElements.forEach(el => {
             el.classList.remove('active');
             if (el.getAttribute('data-lang') === language) {
@@ -102,26 +134,36 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
         
-        // Salva a escolha do idioma no armazenamento local do navegador
         localStorage.setItem('language', language);
         updateTitleDataText(language);
+
+        // Controla as classes do 'toggle switch'
+        if (langSelector) {
+            if (language === 'en') {
+                langSelector.classList.add('lang-en-active');
+                langSelector.classList.remove('lang-pt-active');
+            } else {
+                langSelector.classList.add('lang-pt-active');
+                langSelector.classList.remove('lang-en-active');
+            }
+        }
     }
 
-    // "Ouvinte" que espera por um clique no seletor de idiomas
     if (langSelector) {
         langSelector.addEventListener('click', (event) => {
-            const selectedLang = event.target.getAttribute('data-lang');
+            let target = event.target;
+            if(target.tagName === 'I') {
+                target = target.parentElement; // Clica no icone, pega o span
+            }
+            const selectedLang = target.getAttribute('data-lang');
             if (selectedLang) {
                 translatePage(selectedLang);
             }
         });
     }
 
-    // Ao carregar a página, verifica se já existe um idioma salvo na memória
-    const savedLang = localStorage.getItem('language') || 'pt'; // O padrão é 'pt'
+    const savedLang = localStorage.getItem('language') || 'pt';
     translatePage(savedLang);
-    // ======================================================
-    
     
     // Oculta títulos das seções antes da animação
     let aboutTitle = document.querySelector('#about h2');
@@ -130,117 +172,54 @@ document.addEventListener('DOMContentLoaded', () => {
     if (projectsTitle) projectsTitle.innerHTML = '';
     let skillsTitle = document.querySelector('#skills h2');
     if (skillsTitle) skillsTitle.innerHTML = '';
+
     // --- HABILIDADES: seleção e painel de detalhes ---
     const skillsData = {
-        python: {
-            icon: '<i class="devicon-python-plain colored"></i>',
-            desc_key: 'skill_desc_python' // <-- MUDANÇA AQUI
-        },
-        flask: {
-            icon: '<i class="devicon-flask-original colored"></i>',
-            desc_key: 'skill_desc_flask' // <-- MUDANÇA AQUI
-        },
-        html5: {
-            icon: '<i class="devicon-html5-plain colored"></i>',
-            desc_key: 'skill_desc_html5' // <-- MUDANÇA AQUI
-        },
-        css3: {
-            icon: '<i class="devicon-css3-plain colored"></i>',
-            desc_key: 'skill_desc_css3' // <-- MUDANÇA AQUI
-        },
-        git: {
-            icon: '<i class="devicon-git-plain colored"></i>',
-            desc_key: 'skill_desc_git' // <-- MUDANÇA AQUI
-        },
-        github: {
-            icon: '<i class="devicon-github-original colored"></i>',
-            desc_key: 'skill_desc_github' // <-- MUDANÇA AQUI
-        },
-        vscode: {
-            icon: '<i class="devicon-visualstudio-plain colored"></i>',
-            desc_key: 'skill_desc_vscode' // <-- MUDANÇA AQUI
-        },
-        java: {
-            icon: '<i class="devicon-java-plain colored"></i>',
-            desc_key: 'skill_desc_java' // <-- MUDANÇA AQUI
-        }
+        python: { icon: '<i class="devicon-python-plain colored"></i>', desc_key: 'desc_python' },
+        fastapi: { icon: '<i class="devicon-fastapi-plain colored"></i>', desc_key: 'desc_fastapi' },
+        postgresql: { icon: '<i class="devicon-postgresql-plain colored"></i>', desc_key: 'desc_postgresql' },
+        flask: { icon: '<i class="devicon-flask-original colored"></i>', desc_key: 'desc_flask' },
+        typescript: { icon: '<i class="devicon-typescript-plain colored"></i>', desc_key: 'desc_typescript' },
+        react: { icon: '<i class="devicon-react-original colored"></i>', desc_key: 'desc_react' },
+        nextjs: { icon: '<i class="devicon-nextjs-plain colored" style="filter: invert(1);"></i>', desc_key: 'desc_nextjs' },
+        tailwindcss: { icon: '<i class="devicon-tailwindcss-original colored"></i>', desc_key: 'desc_tailwindcss' },
+        html5: { icon: '<i class="devicon-html5-plain colored"></i>', desc_key: 'desc_html5' },
+        css3: { icon: '<i class="devicon-css3-plain colored"></i>', desc_key: 'desc_css3' },
+        git: { icon: '<i class="devicon-git-plain colored"></i>', desc_key: 'desc_git' },
+        github: { icon: '<i class="devicon-github-original colored"></i>', desc_key: 'desc_github' },
+        vscode: { icon: '<i class="devicon-visualstudio-plain colored"></i>', desc_key: 'desc_vscode' },
+        java: { icon: '<i class="devicon-java-plain colored"></i>', desc_key: 'desc_java' }
     };
 
     const habilidadesLista = document.querySelector('.habilidades-lista');
-    const painel = document.getElementById('painel-habilidade');
+    const painelHab = document.getElementById('painel-habilidade');
     const painelIcone = document.getElementById('painel-icone');
     const painelDescricao = document.getElementById('painel-descricao');
 
-    if (habilidadesLista && painel && painelIcone && painelDescricao) {
-    habilidadesLista.querySelectorAll('.habilidade-item').forEach(item => {
-        item.addEventListener('click', () => {
-            habilidadesLista.querySelectorAll('.habilidade-item').forEach(i => i.classList.remove('selecionada'));
-            item.classList.add('selecionada');
-            const skill = item.getAttribute('data-skill');
-            if (skillsData[skill]) {
-                painelIcone.innerHTML = skillsData[skill].icon;
-                
-                // A MÁGICA ACONTECE AQUI:
-                const currentLang = document.documentElement.lang || 'pt';
-                const descKey = 'desc_' + skill; // Cria a chave (ex: 'desc_python')
-                painelDescricao.textContent = translations[currentLang][descKey]; // Pega a tradução correta
-
-                painel.style.display = 'flex';
-            }
+    if (habilidadesLista && painelHab && painelIcone && painelDescricao) {
+        habilidadesLista.querySelectorAll('.habilidade-item').forEach(item => {
+            item.addEventListener('click', () => {
+                habilidadesLista.querySelectorAll('.habilidade-item').forEach(i => i.classList.remove('selecionada'));
+                item.classList.add('selecionada');
+                const skill = item.getAttribute('data-skill');
+                if (skillsData[skill]) {
+                    painelIcone.innerHTML = skillsData[skill].icon;
+                    const currentLang = document.documentElement.lang || 'pt';
+                    const descKey = 'desc_' + skill; 
+                    painelDescricao.textContent = translations[currentLang][descKey];
+                    painelHab.style.display = 'flex';
+                }
+            });
         });
-    });
-}
+    }
 
-    // Estilo para destacar a habilidade selecionada
     const style = document.createElement('style');
     style.innerHTML = `.habilidade-item.selecionada { border: 2px solid #d279ee; background: rgba(142,68,173,0.15); box-shadow: 0 2px 12px #8e44ad33; }`;
     document.head.appendChild(style);
-    AOS.init({ duration: 1000 }); // Inicia a animação com duração de 1 segundo
-
-// --- TRADUÇÃO --- 
-    function translatePage(language) {
-    document.documentElement.lang = language;
-    const keys = document.querySelectorAll('[data-key]');
-    keys.forEach(el => {
-        const key = el.getAttribute('data-key');
-        if (translations[language] && translations[language][key]) {
-            el.innerHTML = translations[language][key];
-        }
-    });
-
-
-    const painel = document.getElementById('painel-habilidade');
-    if (painel) {
-        painel.style.display = 'none'; // Esconde o painel de descrição
-    }
-    const selectedSkill = document.querySelector('.habilidade-item.selecionada');
-    if (selectedSkill) {
-        selectedSkill.classList.remove('selecionada'); // Remove a classe de seleção da habilidade
-    }
-    // ATUALIZAÇÃO: Controla as classes do 'toggle switch'
-    const langContainer = document.querySelector('.language-selector');
-    langElements.forEach(el => {
-        el.classList.remove('active');
-        if (el.getAttribute('data-lang') === language) {
-            el.classList.add('active');
-        }
-    });
-
-    // Adiciona/remove a classe que move a pílula de fundo
-    if (language === 'en') {
-        langContainer.classList.add('lang-en-active');
-        langContainer.classList.remove('lang-pt-active');
-    } else {
-        langContainer.classList.add('lang-pt-active');
-        langContainer.classList.remove('lang-en-active');
-    }
-
-    localStorage.setItem('language', language);
-    updateTitleDataText(language);
-}
     
+    if (typeof AOS !== 'undefined') { AOS.init({ duration: 1000 }); }
 
-// Animação de digitação com loop (escreve e apaga)
+    // Animação de digitação com loop (escreve e apaga)
     function typeLoopAnimation(element) {
         if (!element) return;
         const originalText = element.getAttribute('data-text');
@@ -268,10 +247,8 @@ document.addEventListener('DOMContentLoaded', () => {
         type();
     }
 
-    // Animação de digitação simples (só escreve)
     function typeOnceAnimation(element) {
         if (!element) return;
-        // Cancela animação anterior se existir
         if (element._typingTimeout) {
             clearTimeout(element._typingTimeout);
             element._typingTimeout = null;
@@ -294,12 +271,11 @@ document.addEventListener('DOMContentLoaded', () => {
         element._typingTimeout = setTimeout(type, 100);
     }
 
-    // Função para esconder e reiniciar animação ao entrar na seção
     function setupSectionTyping(sectionSelector, titleSelector) {
         const section = document.querySelector(sectionSelector);
         const title = document.querySelector(titleSelector);
         if (!section || !title) return;
-    let observer = new IntersectionObserver(entries => {
+        let observer = new IntersectionObserver(entries => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     if (!title._isTyping) {
@@ -307,7 +283,6 @@ document.addEventListener('DOMContentLoaded', () => {
                         typeOnceAnimation(title);
                     }
                 } else {
-                    // Cancela animação e remove texto ao sair
                     if (title._typingTimeout) {
                         clearTimeout(title._typingTimeout);
                         title._typingTimeout = null;
@@ -316,19 +291,13 @@ document.addEventListener('DOMContentLoaded', () => {
                     title._isTyping = false;
                 }
             });
-    }, { threshold: 0.1 });
+        }, { threshold: 0.1 });
         observer.observe(section);
     }
-    
 
-    // Animação de frases alternadas no hello-world
     const helloElement = document.getElementById('hello-world');
     if (helloElement) {
-        const frases = [
-            'Hello, World!',
-            'Programmer Back End',
-            'Enthusiast in Full-Stack'
-        ];
+        const frases = ['Hello, World!', 'Programmer Back End', 'Enthusiast in Full-Stack'];
         let fraseIndex = 0;
         function typeLoopFrases(element) {
             const originalText = frases[fraseIndex];
@@ -359,17 +328,16 @@ document.addEventListener('DOMContentLoaded', () => {
         typeLoopFrases(helloElement);
     }
 
-
     if (savedLang === 'en') {
-    if (aboutTitle) aboutTitle.setAttribute('data-text', 'About Me');
-    setupSectionTyping('#about', '#about h2');
-    if (projectsTitle) projectsTitle.setAttribute('data-text', 'My Projects');
-    setupSectionTyping('#projects', '#projects h2');
-    if (skillsTitle) skillsTitle.setAttribute('data-text', 'My Skills');
-    setupSectionTyping('#skills', '#skills h2');
-    let contactTitle = document.querySelector('#contact h2');
-    if (contactTitle) contactTitle.setAttribute('data-text', 'Contact');
-    setupSectionTyping('#contact', '#contact h2');
+        if (aboutTitle) aboutTitle.setAttribute('data-text', 'About Me');
+        setupSectionTyping('#about', '#about h2');
+        if (projectsTitle) projectsTitle.setAttribute('data-text', 'My Projects');
+        setupSectionTyping('#projects', '#projects h2');
+        if (skillsTitle) skillsTitle.setAttribute('data-text', 'My Skills');
+        setupSectionTyping('#skills', '#skills h2');
+        let contactTitle = document.querySelector('#contact h2');
+        if (contactTitle) contactTitle.setAttribute('data-text', 'Contact');
+        setupSectionTyping('#contact', '#contact h2');
     } else {
         if (aboutTitle) aboutTitle.setAttribute('data-text', 'Sobre Mim');
         setupSectionTyping('#about', '#about h2');
@@ -380,34 +348,23 @@ document.addEventListener('DOMContentLoaded', () => {
         let contactTitle = document.querySelector('#contact h2');
         if (contactTitle) contactTitle.setAttribute('data-text', 'Contato');
         setupSectionTyping('#contact', '#contact h2');
-}
+    }
+
     function updateTitleDataText(language) {
-    const titles = {
-        pt: {
-            about: 'Sobre Mim',
-            projects: 'Meus Projetos',
-            skills: 'Minhas Habilidades',
-            contact: 'Contato'
-        },
-        en: {
-            about: 'About Me',
-            projects: 'My Projects',
-            skills: 'My Skills',
-            contact: 'Contact'
-        }
-    };
+        const titles = {
+            pt: { about: 'Sobre Mim', projects: 'Meus Projetos', skills: 'Minhas Habilidades', contact: 'Contato' },
+            en: { about: 'About Me', projects: 'My Projects', skills: 'My Skills', contact: 'Contact' }
+        };
+        const aboutTitle = document.querySelector('#about h2');
+        const projectsTitle = document.querySelector('#projects h2');
+        const skillsTitle = document.querySelector('#skills h2');
+        const contactTitle = document.querySelector('#contact h2');
 
-    const aboutTitle = document.querySelector('#about h2');
-    const projectsTitle = document.querySelector('#projects h2');
-    const skillsTitle = document.querySelector('#skills h2');
-    const contactTitle = document.querySelector('#contact h2');
-
-    if (aboutTitle) aboutTitle.setAttribute('data-text', titles[language].about);
-    if (projectsTitle) projectsTitle.setAttribute('data-text', titles[language].projects);
-    if (skillsTitle) skillsTitle.setAttribute('data-text', titles[language].skills);
-    if (contactTitle) contactTitle.setAttribute('data-text', titles[language].contact);
-}
-
+        if (aboutTitle) aboutTitle.setAttribute('data-text', titles[language].about);
+        if (projectsTitle) projectsTitle.setAttribute('data-text', titles[language].projects);
+        if (skillsTitle) skillsTitle.setAttribute('data-text', titles[language].skills);
+        if (contactTitle) contactTitle.setAttribute('data-text', titles[language].contact);
+    }
 
     // Animação de Código Matrix 
     function setupMatrix(canvasId) {
@@ -430,9 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
             for (let i = 0; i < drops.length; i++) {
                 const text = letters[Math.floor(Math.random() * letters.length)];
                 ctx.fillText(text, i * fontSize, drops[i] * fontSize);
-                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
-                    drops[i] = 0;
-                }
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) { drops[i] = 0; }
                 drops[i]++;
             }
         }
@@ -442,52 +397,54 @@ document.addEventListener('DOMContentLoaded', () => {
     setupMatrix('matrix-canvas-left');
     setupMatrix('matrix-canvas-right');
 
-    // Cascata lateral animada (efeito Matrix adaptado)
     function setupCascade(canvasId, color) {
-        // Letras saltando para o mouse
         let flyingLetters = [];
         let mouse = { x: null, y: null };
-        // Detecta mouse próximo à lateral
         window.addEventListener('mousemove', (e) => {
-            const rect = canvas.getBoundingClientRect();
             mouse.x = e.clientX;
             mouse.y = e.clientY;
         });
 
         function launchFlyingLetter(col, y) {
             const text = letters[Math.floor(Math.random() * letters.length)];
-            // Posição inicial na lateral da tela
             let startX;
             if (canvasId === 'cascade-left') {
-                startX = 0 + col * fontSize + 18; // 18px de offset da borda
+                startX = 0 + col * fontSize + 18;
             } else {
                 startX = window.innerWidth - canvas.width + col * fontSize - 18;
             }
             flyingLetters.push({
-                text,
-                x: startX,
-                y,
-                alpha: 1,
-                life: 0,
+                text, x: startX, y, alpha: 1, life: 0,
                 vx: (mouse.x - startX) / 30 + (Math.random()-0.5)*2,
                 vy: (mouse.y - y) / 30 + (Math.random()-0.5)*2
             });
         }
-            // Letras saltando para o mouse
+        
+        const canvas = document.getElementById(canvasId);
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        canvas.width = 110;
+        canvas.height = window.innerHeight;
+        const letters = 'ABCDEFGHIJKLMNOPQRSTUVXYZ1234567890@#$%';
+        const fontSize = 16;
+        const columns = Math.floor(canvas.width / fontSize);
+        const drops = [];
+        const trailLength = 22;
+        for (let x = 0; x < columns; x++) { drops[x] = Math.floor(Math.random() * canvas.height / fontSize); }
+
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.font = `bold ${fontSize}px monospace`;
+            
             if (mouse.x !== null && mouse.y !== null) {
-                // Se mouse perto da lateral (esquerda ou direita)
                 const near = (canvasId === 'cascade-left' && mouse.x < 120) || (canvasId === 'cascade-right' && mouse.x > window.innerWidth - 120);
                 if (near && Math.random() > 0.85) {
-                    // Sorteia uma coluna para soltar letra
                     const col = Math.floor(Math.random() * columns);
                     const y = (drops[col] - Math.floor(Math.random()*trailLength)) * fontSize;
-                    if (y > 0 && y < canvas.height) {
-                        launchFlyingLetter(col, y);
-                    }
+                    if (y > 0 && y < canvas.height) { launchFlyingLetter(col, y); }
                 }
             }
 
-            // Desenha letras voando
             for (let i = flyingLetters.length - 1; i >= 0; i--) {
                 const l = flyingLetters[i];
                 ctx.save();
@@ -498,32 +455,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 ctx.font = `bold ${fontSize}px monospace`;
                 ctx.fillText(l.text, l.x, l.y);
                 ctx.restore();
-                // Move em direção ao mouse
                 l.x += l.vx;
                 l.y += l.vy;
                 l.life++;
                 l.alpha -= 0.025;
                 if (l.life > 40 || l.alpha <= 0) flyingLetters.splice(i, 1);
             }
-        const canvas = document.getElementById(canvasId);
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-    canvas.width = 110;
-        canvas.height = window.innerHeight;
-        const letters = 'ABCDEFGHIJKLMNOPQRSTUVXYZ1234567890@#$%';
-    const fontSize = 16;
-    const columns = Math.floor(canvas.width / fontSize);
-    const drops = [];
-    const trailLength = 22;
-        for (let x = 0; x < columns; x++) { drops[x] = Math.floor(Math.random() * canvas.height / fontSize); }
 
-        function draw() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            ctx.font = `bold ${fontSize}px monospace`;
             for (let i = 0; i < drops.length; i++) {
                 for (let j = 0; j < trailLength; j++) {
                     const text = letters[Math.floor(Math.random() * letters.length)];
-                    // Opacidade decrescente para o rastro
                     ctx.globalAlpha = 1 - j / trailLength;
                     ctx.shadowColor = color;
                     ctx.shadowBlur = j === 0 ? 8 : 0;
@@ -541,8 +482,6 @@ document.addEventListener('DOMContentLoaded', () => {
         setInterval(draw, 60);
         window.addEventListener('resize', () => { canvas.height = window.innerHeight; });
     }
-
-    
     setupCascade('cascade-left', '#d279ee');
     setupCascade('cascade-right', '#8e44ad');
     
@@ -551,33 +490,60 @@ document.addEventListener('DOMContentLoaded', () => {
     // ======================================================
     window.addEventListener('scroll', () => {
         let sections = document.querySelectorAll('section');
-        // Seleciona APENAS os links dentro do menu de navegação (exclui o H)
         let navLinks = document.querySelectorAll('nav ul li a');
-
         let currentId = '';
 
         sections.forEach(sec => {
             let top = window.scrollY;
-            let offset = sec.offsetTop - 150; // -150 é para compensar a altura do Header fixo
+            let offset = sec.offsetTop - 150;
             let height = sec.offsetHeight;
             let id = sec.getAttribute('id');
-
-            
-
-            if(top >= offset && top < offset + height) {
-                currentId = id;
-            }
+            if(top >= offset && top < offset + height) { currentId = id; }
         });
 
         if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 50) {
-        currentId = 'contact';
+            currentId = 'contact';
         }
 
         navLinks.forEach(link => {
             link.classList.remove('active-link');
             if(currentId && link.getAttribute('href').includes(currentId)) {
-            link.classList.add('active-link');
-        }
+                link.classList.add('active-link');
+            }
+        });
     });
-});
-});
+
+    // ======================================================
+    // --- LÓGICA DO PAINEL DE PROJETOS ---
+    // ======================================================
+    const botoesSaberMais = document.querySelectorAll('.btn-saber-mais');
+    const painelProjeto = document.getElementById('painel-projeto');
+    const painelProjTitulo = document.getElementById('painel-projeto-titulo');
+    const painelProjDescricao = document.getElementById('painel-projeto-descricao');
+    const fecharPainelProj = document.getElementById('fechar-painel');
+
+    botoesSaberMais.forEach(botao => {
+        botao.addEventListener('click', () => {
+            const projectId = botao.getAttribute('data-project');
+            const lang = document.documentElement.lang || 'pt';
+
+            const titleKey = `project${projectId}_title`;
+            const detailsKey = `details_${projectId}`;
+
+            if (translations[lang] && translations[lang][detailsKey]) {
+                painelProjTitulo.innerHTML = translations[lang][titleKey];
+                painelProjDescricao.innerHTML = translations[lang][detailsKey];
+                painelProjeto.style.display = 'block';
+
+                painelProjeto.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        });
+    });
+
+    if (fecharPainelProj) {
+        fecharPainelProj.addEventListener('click', () => {
+            painelProjeto.style.display = 'none';
+        });
+    }
+
+}); // <-- FIM DO ÚNICO DOMContentLoaded

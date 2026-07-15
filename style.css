@@ -487,8 +487,106 @@ nav a.active-link {
     transform: translateY(-2px); /* Leve subida para destaque */
 }
 
+/* Container para os botões ficarem lado a lado */
+.botoes-projeto {
+    display: flex;
+    gap: 12px;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
 
+/* Remove a margem extra do botão antigo */
+.card-content .botao-projeto {
+    margin-top: 0;
+}
 
+/* Estilo base IGUAL para os dois botões (Link e Button) */
+.botao-projeto {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.2rem;
+    background-color: #8e44ad;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #8e44ad; /* Garantindo 2px para ambos */
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    height: 42px; /* Altura cravada para os dois */
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 0; /* Remove margens nativas do HTML */
+}
+
+.botao-projeto:hover {
+    background-color: #7d3c98;
+    border-color: #7d3c98;
+}
+
+/* Estilo do botão secundário (Saber Mais) */
+.botao-secundario {
+    background-color: transparent;
+    color: #d279ee;
+    border: 2px solid #8e44ad; /* O erro estava aqui: antes era 1px */
+}
+
+.botao-secundario:hover {
+    background-color: rgba(142, 68, 173, 0.15);
+    color: #fff;
+    border-color: #d279ee;
+}
+
+/* Painel Global de Projetos (Fica embaixo do carrossel) */
+.painel-projeto {
+    position: relative;
+    margin: 3rem auto 0 auto;
+    max-width: 800px;
+    background: rgba(22, 16, 32, 0.8);
+    border-radius: 15px;
+    border-left: 4px solid #8e44ad;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    padding: 2.5rem;
+    animation: slideDown 0.3s ease-out forwards;
+    text-align: left;
+}
+
+.painel-projeto h3 {
+    color: #d279ee;
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+.painel-projeto p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+
+.fechar-painel {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    color: #b97ddb;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.fechar-painel:hover {
+    color: #fff;
+}
+
+/* Animação suave para a aba descendo */
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 
 /* ================================================================= */
 /*                        CÓDIGO RESPONSIVO 		                 */
