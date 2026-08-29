@@ -22,12 +22,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'project3_title': 'Site de Portfólio Pessoal',
             'project4_title': 'Pc Control Hub',
             'project5_title': 'AI Privacy Firewall',
+            'project6_title': 'Match Alarm',
 
             'project1_desc': 'Plataforma full-stack de gerenciamento de torneios de Overwatch 2, desenvolvida para um streamer.',
             'project2_desc': 'Script em Python que coleta vagas de tecnologia diretamente da API da Gupy.',
             'project3_desc': 'Meu portfólio profissional construído com HTML/CSS e deploy automatizado na Vercel.',
             'project4_desc': 'Aplicativo de gerenciamento do computador feito exclusivamente por Python.',
             'project5_desc': 'Firewall em Python que utiliza NLP para sanitizar dados sensíveis e garantir a conformidade com a LGPD em interações com IAs.',
+            'project6_desc': 'Aplicativo para Windows que detecta a tela “Partida Encontrada” do Overwatch e dispara alarme para celulares na mesma rede local.',
             
             'project_button': 'Ver no GitHub',
             'skills_title': 'Minhas Habilidades',
@@ -56,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'details_3': 'Construído do zero sem o uso de templates, focando em design responsivo, animações em JavaScript puro (como o efeito Matrix) e controle de versão eficiente integrado à Vercel.',
             'details_4': 'Ferramenta desktop robusta utilizando a interface gráfica do PySide6 conectada diretamente à API do Windows para executar tarefas de sistema e automações de baixo nível.',
             'details_5': 'Solução focada em segurança da informação. Utilizei Processamento de Linguagem Natural (NLP) via FastAPI para criar um proxy que anonimiza dados confidenciais antes que cheguem a modelos de inteligência artificial públicos.',
+            'details_6': 'Aplicativo Windows que usa captura de tela, template matching com OpenCV e comunicação via WebSocket para detectar a tela “Partida Encontrada” do Overwatch e avisar celulares na mesma rede local com som e vibração mesmo em segundo plano.',
         },
         'en': {
             'nav_about': 'About Me',
@@ -74,12 +77,14 @@ document.addEventListener('DOMContentLoaded', () => {
             'project3_title': 'Personal Portfolio Website',
             'project4_title': 'Pc Control Hub',
             'project5_title': 'AI Privacy Firewall',
+            'project6_title': 'Match Alarm',
 
             'project1_desc': 'Full-stack Overwatch 2 tournament management platform, developed for a streamer.',
             'project2_desc': 'Python script that collects tech job vacancies directly from the Gupy API.',
             'project3_desc': 'My professional portfolio built with HTML/CSS and automated deployment on Vercel.',
             'project4_desc': 'Computer management application built exclusively with Python.',
             'project5_desc': 'Python-based firewall using NLP to sanitize sensitive data and ensure data privacy compliance in AI interactions.',
+            'project6_desc': 'Windows app that detects the Overwatch “Match Found” screen and sends an alarm to phones on the same local network.',
             
             'project_button': 'View on GitHub',
             'skills_title': 'My Skills',
@@ -108,6 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'details_3': 'Built from scratch without using templates, focusing on responsive design, pure JavaScript animations (like the Matrix effect), and efficient version control integrated with Vercel.',
             'details_4': 'Robust desktop tool using the PySide6 graphical interface connected directly to the Windows API to execute system tasks and low-level automations.',
             'details_5': 'Information security-focused solution. I used Natural Language Processing (NLP) via FastAPI to create a proxy that anonymizes sensitive data before it reaches public artificial intelligence models.',
+            'details_6': 'Windows application that uses screen capture, OpenCV template matching, and WebSocket communication to detect the Overwatch “Match Found” screen and notify phones on the same local network with sound and vibration even in the background.',
         }
     };
 
