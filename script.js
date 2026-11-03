@@ -31,12 +31,12 @@ document.addEventListener('DOMContentLoaded', () => {
             'project5_title': 'AI Privacy Firewall',
             'project6_title': 'Match Alarm',
 
-            'project1_desc': 'Plataforma full-stack para gestão de torneios de Overwatch 2, com autenticação, painel administrativo e automação de chaves e fases de competição.',
+            'project1_desc': 'Plataforma desenvolvida em parceria para gerenciar um torneio de Overwatch 2 com 56 equipes. Back-end em FastAPI e PostgreSQL, autenticação JWT, chaveamento automático nos modelos eliminatório e suíço e registro dos resultados das partidas.',
             'project2_desc': 'Automatização em Python para coletar vagas de tecnologia, padronizar dados e facilitar a busca por oportunidades relevantes em tempo real.',
             'project3_desc': 'Portfolio profissional em HTML/CSS/JS com design responsivo, animações e deploy automatizado para apresentar projetos e trajetória técnica.',
             'project4_desc': 'Aplicativo desktop em Python para centralizar tarefas do sistema, automações e gerenciamento do ambiente Windows com interface intuitiva.',
-            'project5_desc': 'Solução focada em privacidade para filtrar e anonimizar dados sensíveis antes de enviados a modelos de IA, reforçando segurança e conformidade.',
-            'project6_desc': 'Sistema desktop + mobile para detectar a tela de partida encontrada do Overwatch e avisar usuários em tempo real pela mesma rede local com som e vibração.',
+            'project5_desc': 'Proxy que identifica dados pessoais, como CPF, e os substitui por identificadores temporários antes de enviar o texto a modelos de IA. Feito com Microsoft Presidio e Gemini, com recuperação controlada dos dados originais quando necessário.',
+            'project6_desc': 'Ferramenta que monitora a tela com OpenCV e detecta a tela Partida Encontrada do Overwatch. Envia o alerta por WebSocket na rede local para um app Android, que toca um som e vibra mesmo em segundo plano. Publicada no GitHub com instalador para Windows.',
             
             'project_button': 'Ver no GitHub',
             'skills_title': 'Minhas Habilidades',
@@ -93,12 +93,12 @@ document.addEventListener('DOMContentLoaded', () => {
             'project5_title': 'AI Privacy Firewall',
             'project6_title': 'Match Alarm',
 
-            'project1_desc': 'Full-stack platform for managing Overwatch 2 tournaments, with authentication, admin dashboard, and automation for brackets and competition stages.',
+            'project1_desc': 'Platform built in partnership to manage an Overwatch 2 tournament with 56 teams. FastAPI and PostgreSQL back end, JWT authentication, automatic bracket generation for single-elimination and Swiss formats, and match result tracking.',
             'project2_desc': 'Python automation to collect tech job vacancies, standardize data, and make it easier to find relevant opportunities in real time.',
             'project3_desc': 'Professional portfolio built with HTML/CSS/JS, responsive design, animations, and automated deployment to present projects and technical background.',
             'project4_desc': 'Python desktop app to centralize system tasks, automations, and Windows environment management with an intuitive interface.',
-            'project5_desc': 'Privacy-focused solution to filter and anonymize sensitive data before sending it to AI models, strengthening security and compliance.',
-            'project6_desc': 'Desktop + mobile system to detect the Overwatch match-found screen and notify users in real time through the same local network with sound and vibration.',
+            'project5_desc': 'Proxy that detects personal data, such as CPF tax IDs, and replaces it with temporary identifiers before text reaches AI models. Built with Microsoft Presidio and Gemini, with controlled recovery of the original data when needed.',
+            'project6_desc': 'Tool that watches the screen with OpenCV and detects the Match Found screen of Overwatch. It sends the alert over WebSocket on the local network to an Android app, which plays a sound and vibrates even in the background. Published on GitHub with a Windows installer.',
             
             'project_button': 'View on GitHub',
             'skills_title': 'My Skills',
@@ -187,11 +187,11 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Oculta títulos das seções antes da animação
     let aboutTitle = document.querySelector('#about h2');
-    if (aboutTitle) aboutTitle.innerHTML = '';
+    /* titulo sem digitacao */
     let projectsTitle = document.querySelector('#projects h2');
-    if (projectsTitle) projectsTitle.innerHTML = '';
+    /* titulo sem digitacao */
     let skillsTitle = document.querySelector('#skills h2');
-    if (skillsTitle) skillsTitle.innerHTML = '';
+    /* titulo sem digitacao */
 
     // --- HABILIDADES: seleção e painel de detalhes ---
     const skillsData = {
@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const style = document.createElement('style');
-    style.innerHTML = `.habilidade-item.selecionada { border: 2px solid #d279ee; background: rgba(142,68,173,0.15); box-shadow: 0 2px 12px #8e44ad33; }`;
+    style.innerHTML = `.habilidade-item.selecionada { border: 2px solid #e0a84a; background: rgba(224,168,74,0.12); box-shadow: 0 2px 12px #8a6a2e33; }`;
     document.head.appendChild(style);
     
     if (typeof AOS !== 'undefined') { AOS.init({ duration: 1000 }); }
@@ -292,6 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function setupSectionTyping(sectionSelector, titleSelector) {
+        return; // digitação desativada
         const section = document.querySelector(sectionSelector);
         const title = document.querySelector(titleSelector);
         if (!section || !title) return;
@@ -400,9 +401,9 @@ document.addEventListener('DOMContentLoaded', () => {
         for (let x = 0; x < columns; x++) { drops[x] = 1; }
 
         function draw() {
-            ctx.fillStyle = 'rgba(18, 12, 24, 0.05)';
+            ctx.fillStyle = 'rgba(15, 14, 18, 0.05)';
             ctx.fillRect(0, 0, canvas.width, canvas.height);
-            ctx.fillStyle = '#8e44ad';
+            ctx.fillStyle = '#8a6a2e';
             ctx.font = `${fontSize}px arial`;
             for (let i = 0; i < drops.length; i++) {
                 const text = letters[Math.floor(Math.random() * letters.length)];
@@ -502,8 +503,8 @@ document.addEventListener('DOMContentLoaded', () => {
         setInterval(draw, 60);
         window.addEventListener('resize', () => { canvas.height = window.innerHeight; });
     }
-    setupCascade('cascade-left', '#d279ee');
-    setupCascade('cascade-right', '#8e44ad');
+    setupCascade('cascade-left', '#e0a84a');
+    setupCascade('cascade-right', '#8a6a2e');
     
     // ======================================================
     // SCROLL SPY (Destacar menu ao rolar)

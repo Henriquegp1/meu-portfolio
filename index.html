@@ -1,95 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Henrique Pereira | Desenvolvedor Python</title>
-    
+    <title>Henrique Pereira | Desenvolvedor Backend Python</title>
+    <meta name="description" content="Portfólio de Henrique Pereira: backend em Python, automação, APIs e sistemas em tempo real.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet"><!--Bibliotecas de ícones  --> <!--  -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
     <link rel="stylesheet" href="style.css">
-
-     <!-- Animacao 1 -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-
 </head>
 <body>
-    <!-- Cascatas laterais -->
     <canvas id="cascade-left" class="cascade-canvas"></canvas>
     <canvas id="cascade-right" class="cascade-canvas"></canvas>
     <canvas id="matrix-canvas-left"></canvas>
     <canvas id="matrix-canvas-right"></canvas>
-    <div class="background-gradient"></div>
 
-    
-    <!-- Botoes -->
     <header id="main-header">
-        <div class="logo">
-            <a href="#hero-section">H</a>
-        </div>
+        <div class="logo"><a href="#hero-section" aria-label="Início">H</a></div>
         <nav>
             <ul>
-                <li><a href="#about" data-key="nav_about">Sobre Mim</a></li>
+                <li><a href="#about" data-key="nav_about">Sobre</a></li>
                 <li><a href="#projects" data-key="nav_projects">Projetos</a></li>
                 <li><a href="#skills" data-key="nav_skills">Habilidades</a></li>
                 <li><a href="#contact" data-key="nav_contact">Contato</a></li>
             </ul>
         </nav>
         <div class="language-selector">
-            <span data-lang="pt" class="active"><i class="fas fa-globe"></i> PT</span>
-            <span data-lang="en"><i class="fas fa-globe"></i> EN</span>
+            <span data-lang="pt" class="active">PT</span>
+            <span data-lang="en">EN</span>
         </div>
     </header>
 
-    <!-- Texto Inicial -->
     <main>
-        <section id="hero-section" >
+        <section id="hero-section">
             <div class="hero-content">
-                <p id="hello-world" class="typing-effect" data-key="hero_greeting">Hello, World!</p>
-                <h1>
-                    <span data-key="hero_intro">Prazer, eu sou</span><br>
-                    <span class="gradient-text">Henrique.</span>
-                </h1>
-                <p class="hero-badge">Python Developer · Backend · Automação · Sistemas em tempo real</p>
+                <p id="hello-world" class="hero-kicker" data-key="hero_greeting">Hello, World!</p>
+                <h1><span data-key="hero_intro">Prazer, eu sou</span><br>Henrique Pereira.</h1>
+                <p class="hero-role">Python Developer · Backend · Automação · Sistemas em tempo real</p>
                 <p class="bio" data-key="hero_bio">
                     Desenvolvedor Python com foco em backend, automação e soluções que resolvem problemas reais com código limpo, escalável e funcional. Também estudo fundamentos de cloud computing e arquitetura em nuvem.
                 </p>
-                <div class="focus-tags" aria-label="Áreas de atuação">
-                    <span>Python</span>
-                    <span>Backend</span>
-                    <span>APIs</span>
-                    <span>Automação</span>
-                    <span>Cloud</span>
-                </div>
+                <ul class="focus-tags" aria-label="Áreas de atuação">
+                    <li>Python</li>
+                    <li>Backend</li>
+                    <li>APIs</li>
+                    <li>Automação</li>
+                    <li>Cloud</li>
+                </ul>
                 <div class="hero-actions">
-                    <a href="assets/Currículo Henrique Estagio TI1.pdf" download class="botao botao-cv" data-key="cv_button">
-                        <i class="fas fa-download"></i> Baixar Currículo
+                    <a href="assets/Curriculo-Henrique-Pereira.pdf" download class="botao botao-cv" data-key="cv_button">
+                        <i class="fas fa-download" aria-hidden="true"></i> Baixar currículo
                     </a>
-                    <a href="https://www.linkedin.com/in/henrique-sistemas/" target="_blank" class="botao botao-secundario">
-                        <i class="fab fa-linkedin"></i> LinkedIn
+                    <a href="https://www.linkedin.com/in/henrique-sistemas/" target="_blank" rel="noopener" class="botao botao-secundario">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Sobre Mim -->
-        <hr class="section-divider">
-
-        <section id="about" data-aos="fade-up">
-                <div class="about-content">
-                <!-- Foto -->
-                <img src="https://avatars.githubusercontent.com/u/184463510?s=400&u=03404acec1c9831929cdf286c2ec536e5c359681&v=44" alt="Foto de Henrique Pereira" class="profile-pic" data-aos="fade-right">
-                <!--Texto Sobre Mim  -->
-                <div class="about-text" data-aos="fade-left">
-                    <h2 class="typing-effect" data-key="about_title">Sobre Mim</h2>
-                     <p data-key="about_desc">
-                         Graduado em Análise e Desenvolvimento de Sistemas e atualmente cursando Ciência da Computação, desenvolvo soluções em Python com foco em backend, automação, integrações e sistemas que resolvem problemas reais de forma prática e escalável.
+        <section id="about">
+            <div class="about-content">
+                <img src="https://avatars.githubusercontent.com/u/184463510?s=400&u=03404acec1c9831929cdf286c2ec536e5c359681&v=44" alt="Foto de Henrique Pereira" class="profile-pic" width="400" height="400" loading="lazy">
+                <div class="about-text">
+                    <h2 data-key="about_title">Sobre mim</h2>
+                    <p data-key="about_desc">
+                        Graduado em Análise e Desenvolvimento de Sistemas e atualmente cursando Ciência da Computação, desenvolvo soluções em Python com foco em backend, automação, integrações e sistemas que resolvem problemas reais de forma prática e escalável.
                         <br><br>
                         Minha trajetória começou com scripts e automações simples e evoluiu para aplicações mais robustas, com arquitetura bem estruturada, APIs em FastAPI, comunicação em tempo real e processos orientados a produtividade e confiabilidade.
                         <br><br>
@@ -101,56 +80,37 @@
             </div>
         </section>
 
-        <hr class="section-divider">
-
-        <section class="featured-case" data-aos="fade-up">
+        <section class="featured-case">
             <div class="featured-header">
-                <span class="featured-label">Projeto em destaque</span>
                 <h2>Match Alarm</h2>
+                <p class="featured-subtitle">Projeto em destaque</p>
             </div>
             <div class="featured-content">
-                <div class="featured-copy">
-                    <p>
-                        Sistema desktop + mobile para detectar a tela de partida encontrada do Overwatch e alertar usuários em tempo real pela rede local, com vibração e som mesmo em segundo plano.
-                    </p>
-                    <ul class="featured-points">
-                        <li><strong>Problema:</strong> ausência de alerta rápido e confiável durante partidas competitivas.</li>
-                        <li><strong>Solução:</strong> captura de tela, matching por imagem e comunicação em tempo real via WebSocket.</li>
-                        <li><strong>Stack:</strong> Python, OpenCV, CustomTkinter, WebSocket e automação Windows.</li>
-                    </ul>
-                </div>
-                <div class="featured-visual">
-                    <div class="featured-card">
-                        <span class="featured-mini-tag">Realtime Alert</span>
-                        <h3>Detecção por imagem</h3>
-                        <p>Processamento visual + notificação mobile em rede local.</p>
-                    </div>
-                </div>
+                <p>
+                    Sistema desktop + mobile para detectar a tela de partida encontrada do Overwatch e alertar usuários em tempo real pela rede local, com vibração e som mesmo em segundo plano.
+                </p>
+                <dl class="featured-points">
+                    <div><dt>Problema</dt><dd>Ausência de alerta rápido e confiável durante partidas competitivas.</dd></div>
+                    <div><dt>Solução</dt><dd>Captura de tela, matching por imagem e comunicação em tempo real via WebSocket.</dd></div>
+                    <div><dt>Stack</dt><dd>Python, OpenCV, CustomTkinter, WebSocket e automação Windows.</dd></div>
+                </dl>
             </div>
         </section>
 
-        <hr class="section-divider">
-
-        <section class="studies-section" data-aos="fade-up">
-            <div class="section-header-block">
-                <span class="section-kicker">Base + evolução</span>
-                <h2 data-key="studies_title">Formação e Estudos</h2>
-            </div>
-
+        <section class="studies-section">
+            <h2 data-key="studies_title">Formação e estudos</h2>
             <div class="studies-grid">
                 <article class="study-card">
                     <span class="study-badge">Acadêmico</span>
                     <h3 data-key="study1_title">Ciência da Computação</h3>
                     <p data-key="study1_desc">Cursando Ciência da Computação, com foco em aprofundar fundamentos de algoritmos, arquitetura de software e desenvolvimento de soluções robustas.</p>
                 </article>
-
                 <article class="study-card">
                     <span class="study-badge">Técnico</span>
                     <h3 data-key="study2_title">Análise e Desenvolvimento de Sistemas</h3>
                     <p data-key="study2_desc">Formação que consolidou minha base em lógica, programação, banco de dados, sistemas e desenvolvimento de software com visão prática.</p>
                 </article>
-
-                <article class="study-card highlight-study">
+                <article class="study-card study-card-current">
                     <span class="study-badge">Em andamento</span>
                     <h3 data-key="study3_title">Cloud e arquitetura em nuvem</h3>
                     <p data-key="study3_desc">Estou ampliando meus estudos em cloud computing, infraestrutura em nuvem e arquitetura moderna para construir soluções mais escaláveis e preparadas para produção.</p>
@@ -158,181 +118,117 @@
             </div>
         </section>
 
-        <hr class="section-divider">
-        <!-- Projetos -->
-        <section id="projects" data-aos="fade-up">
-            <h2 class="typing-effect" data-key="projects_title">Projetos</h2>
-            <div class="projetos-grid">
-                
-                <div class="projeto-card featured-project">
-                    <img src="https://github.com/Henriquegp1/meu-portfolio/blob/main/assets/Mach_alarm1.png?raw=true" alt="Imagem do Projeto Match Alarm">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project6_title">Match Alarm</h3>
-                            <p data-key="project6_desc">Sistema desktop + mobile para detectar a tela de partida encontrada do Overwatch e alertar usuários em tempo real pela rede local.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">OpenCV</span>
-                                <span class="tag">WebSocket</span>
-                                <span class="tag">Windows</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/App-Alarme" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="6" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+        <section id="projects">
+            <h2 data-key="projects_title">Projetos</h2>
+            <ul class="projetos-lista">
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://github.com/Henriquegp1/meu-portfolio/blob/main/assets/Mach_alarm1.png?raw=true" alt="Captura do Match Alarm" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project6_title">Match Alarm</h3>
+                        <p data-key="project6_desc">Sistema desktop + mobile para detectar a tela de partida encontrada do Overwatch e alertar usuários em tempo real pela rede local.</p>
+                        <p class="projeto-stack">Python, OpenCV, WebSocket, Windows</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/App-Alarme" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="6" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-
-                <div class="projeto-card">
-                    <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/siteoverwach.jpg" alt="Imagem do Projeto Overwatch">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project1_title">Overwatch Stadium</h3>
-                            <p data-key="project1_desc">Plataforma full-stack para gestão de torneios de Overwatch 2, com autenticação, painel administrativo e automação de chaves.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">PostgreSQL</span>
-                                <span class="tag">Next.js</span>
-                                <span class="tag">TypeScript</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/overwatch-stadium-web" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="1" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+                </li>
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/siteoverwach.jpg" alt="Captura do Overwatch Stadium" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project1_title">Overwatch Stadium</h3>
+                        <p data-key="project1_desc">Plataforma full-stack para gestão de torneios de Overwatch 2, com autenticação, painel administrativo e automação de chaves e fases de competição.</p>
+                        <p class="projeto-stack">FastAPI, PostgreSQL, Next.js, TypeScript</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/overwatch-stadium-web" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="1" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-
-                <div class="projeto-card">
-                    <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/carbon%20(2).png" alt="Imagem do Projeto Web Scraper">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project2_title">Web Scraper de Vagas</h3>
-                            <p data-key="project2_desc">Automatização em Python para coletar vagas de tecnologia e facilitar a busca por oportunidades relevantes.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">Requests</span>
-                                <span class="tag">API</span>
-                                <span class="tag">JSON</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/scraper-vagas-gupy" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="2" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+                </li>
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/carbon%20(2).png" alt="Captura do Web Scraper de Vagas" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project2_title">Web Scraper de Vagas</h3>
+                        <p data-key="project2_desc">Automatização em Python para coletar vagas de tecnologia e facilitar a busca por oportunidades relevantes.</p>
+                        <p class="projeto-stack">Python, Requests, API, JSON</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/scraper-vagas-gupy" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="2" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-                
-                <div class="projeto-card">
-                    <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/Design%20sem%20nome%20(4).png" alt="Imagem do Projeto Portfólio">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project3_title">Site de Portfólio Pessoal</h3>
-                            <p data-key="project3_desc">Portfolio profissional em HTML/CSS/JS com design responsivo e deploy automatizado para apresentar projetos e trajetória.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">HTML</span>
-                                <span class="tag">CSS</span>
-                                <span class="tag">Deploy</span>
-                                <span class="tag">Vercel</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/meu-portfolio" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="3" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+                </li>
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/Design%20sem%20nome%20(4).png" alt="Captura do site de portfólio" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project3_title">Site de Portfólio Pessoal</h3>
+                        <p data-key="project3_desc">Portfólio profissional em HTML/CSS/JS com design responsivo e deploy automatizado para apresentar projetos e trajetória.</p>
+                        <p class="projeto-stack">HTML, CSS, JavaScript, Vercel</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/meu-portfolio" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="3" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-                
-                <div class="projeto-card">
-                    <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/Pc_Hub.png" alt="Imagem do Projeto de controle do PC">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project4_title">Pc Control Hub</h3>
-                            <p data-key="project4_desc">Aplicativo desktop em Python para centralizar automações e tarefas do ambiente Windows com interface intuitiva.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">Pyside6</span>
-                                <span class="tag">Windows API</span>
-                                <span class="tag">Automação</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/PC-Control-Hub.git" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="4" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+                </li>
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/Pc_Hub.png" alt="Captura do PC Control Hub" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project4_title">PC Control Hub</h3>
+                        <p data-key="project4_desc">Aplicativo desktop em Python para centralizar automações e tarefas do ambiente Windows com interface intuitiva.</p>
+                        <p class="projeto-stack">Python, PySide6, Windows API, Automação</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/PC-Control-Hub.git" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="4" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-
-                <div class="projeto-card">
-                    <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/AI_Firewall.png" alt="Imagem do Projeto de cofre de ia">
-                    <div class="card-bar">
-                        <div class="card-content">
-                            <h3 data-key="project5_title">AI Privacy Firewall</h3>
-                            <p data-key="project5_desc">Solução focada em privacidade para filtrar e anonimizar dados sensíveis antes de enviá-los a modelos de IA.</p>
-                            
-                            <div class="projeto-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">Cybersecurity</span>
-                                <span class="tag">NLP</span>
-                            </div>
-
-                            <div class="botoes-projeto">
-                                <a href="https://github.com/Henriquegp1/Cofre-IA-Privacy-Firewall.git" target="_blank" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
-                                <button class="botao-projeto botao-secundario btn-saber-mais" data-project="5" data-key="btn_saber_mais">Saber Mais</button>
-                            </div>
-
-                            
+                </li>
+                <li class="projeto-item">
+                    <div class="projeto-media">
+                        <img src="https://raw.githubusercontent.com/Henriquegp1/meu-portfolio/refs/heads/main/assets/AI_Firewall.png" alt="Captura do AI Privacy Firewall" loading="lazy">
+                    </div>
+                    <div class="projeto-texto">
+                        <h3 data-key="project5_title">AI Privacy Firewall</h3>
+                        <p data-key="project5_desc">Solução focada em privacidade para filtrar e anonimizar dados sensíveis antes de enviá-los a modelos de IA.</p>
+                        <p class="projeto-stack">Python, FastAPI, Cybersecurity, NLP</p>
+                        <div class="botoes-projeto">
+                            <a href="https://github.com/Henriquegp1/Cofre-IA-Privacy-Firewall.git" target="_blank" rel="noopener" class="botao-projeto" data-key="project_button">Ver no GitHub</a>
+                            <button class="botao-projeto botao-secundario btn-saber-mais" data-project="5" data-key="btn_saber_mais">Saber mais</button>
                         </div>
                     </div>
-                </div>
-
-            </div>
+                </li>
+            </ul>
             <div class="painel-projeto" id="painel-projeto" style="display:none;">
-                <button class="fechar-painel" id="fechar-painel"><i class="fas fa-times"></i></button>
+                <button class="fechar-painel" id="fechar-painel" aria-label="Fechar"><i class="fas fa-times" aria-hidden="true"></i></button>
                 <h3 id="painel-projeto-titulo">Título</h3>
                 <p id="painel-projeto-descricao">Descrição detalhada vai aparecer aqui...</p>
             </div>
         </section>
     </main>
 
-    <!-- Icones de Habilidade -->
-    <section id="skills" class="habilidades-faixa" data-aos="fade-up">
-        <h2 class="typing-effect" data-key="skills_title">Habilidades</h2>
-        <div class="habilidades-lista habilidades-scroll">
-            <div class="habilidade-item" data-skill="python"><i class="devicon-python-plain colored"></i> Python</div>
-            <div class="habilidade-item" data-skill="fastapi"><i class="devicon-fastapi-plain colored"></i> FastAPI</div>
-            <div class="habilidade-item" data-skill="postgresql"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</div>
-            <div class="habilidade-item" data-skill="flask"><i class="devicon-flask-original colored"></i> Flask</div>
-            <div class="habilidade-item" data-skill="typescript"><i class="devicon-typescript-plain colored"></i> TypeScript</div>
-            <div class="habilidade-item" data-skill="react"><i class="devicon-react-original colored"></i> React</div>
-            <div class="habilidade-item" data-skill="nextjs"><i class="devicon-nextjs-plain colored" style="filter: invert(1);"></i> Next.js</div>
-            <div class="habilidade-item" data-skill="tailwindcss"><i class="devicon-tailwindcss-original colored"></i> Tailwind</div>
-            <div class="habilidade-item" data-skill="html5"><i class="devicon-html5-plain colored"></i> HTML5</div>
-            <div class="habilidade-item" data-skill="css3"><i class="devicon-css3-plain colored"></i> CSS3</div>
-            <div class="habilidade-item" data-skill="git"><i class="devicon-git-plain colored"></i> Git</div>
-            <div class="habilidade-item" data-skill="java"><i class="devicon-java-plain colored"></i> Java</div>
+    <section id="skills" class="habilidades-faixa">
+        <h2 data-key="skills_title">Habilidades</h2>
+        <div class="habilidades-lista">
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="python"><i class="devicon-python-plain colored" aria-hidden="true"></i> Python</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="fastapi"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i> FastAPI</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="postgresql"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="flask"><i class="devicon-flask-original colored" aria-hidden="true"></i> Flask</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="typescript"><i class="devicon-typescript-plain colored" aria-hidden="true"></i> TypeScript</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="react"><i class="devicon-react-original colored" aria-hidden="true"></i> React</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="nextjs"><i class="devicon-nextjs-plain colored" aria-hidden="true"></i> Next.js</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="tailwindcss"><i class="devicon-tailwindcss-original colored" aria-hidden="true"></i> Tailwind</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="html5"><i class="devicon-html5-plain colored" aria-hidden="true"></i> HTML5</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="css3"><i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS3</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="git"><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</div>
+            <div class="habilidade-item" tabindex="0" role="button" data-skill="java"><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</div>
         </div>
         <div class="painel-habilidade" id="painel-habilidade" style="display:none;">
             <div class="painel-icone" id="painel-icone" data-key="skill_icon_name"></div>
@@ -340,26 +236,15 @@
         </div>
     </section>
 
-    <!-- Contato -->
-    <section id="contact" data-aos="fade-up">
-        <h2 class="typing-once" data-key="contact_title">Contato</h2>
+    <section id="contact">
+        <h2 data-key="contact_title">Contato</h2>
         <p class="contact-subtitle" data-key="contact_subtitle">Disponível para oportunidades em desenvolvimento backend, automação e soluções em Python. Também estou ampliando meus estudos em cloud computing e arquitetura em nuvem.</p>
-        <p class="contact-cta">henriquegp17@gmail.com</p>
+        <p class="contact-cta"><a href="mailto:henriquegp17@gmail.com">henriquegp17@gmail.com</a></p>
         <div class="botoes-contato">
-            <!-- Github -->
-            <a href="https://github.com/Henriquegp1" target="_blank" class="botao github-botao">
-                <i class="fab fa-github"></i> GitHub
-            </a>
-            <!-- Linkedin -->
-            <a href="https://www.linkedin.com/in/henrique-sistemas/" target="_blank" class="botao linkedin-botao">
-                <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
+            <a href="https://github.com/Henriquegp1" target="_blank" rel="noopener" class="botao github-botao"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/henrique-sistemas/" target="_blank" rel="noopener" class="botao linkedin-botao"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
         </div>
     </section>
-    
-    <!-- animacao 1 -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 
     <script src="script.js"></script>
 </body>
